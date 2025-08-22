@@ -1,0 +1,62 @@
+body {
+    background-color: gray;
+    /* світло-сірий фон сторінки */
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 80%;
+    margin: 3% auto;
+    padding: 5%;
+    background-color: #9edfdf;
+    box-shadow: 0 0 2% rgba(0, 0, 0, 0.1);
+    border-radius: 2%;
+}
+
+.header {
+    margin: 0.4%;
+    padding: 1%;
+    background-color: gray;
+    box-shadow: 0 0 2% rgba(0, 0, 0, 0.1);
+    border-radius: 2%;
+    color: white;
+}
+
+.header a:link {
+    color: white;
+    text-decoration: none;
+}
+
+.header a:visited {
+    color: white;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+.header a:active {
+    color: #c0392b;
+}
+
+.content {
+    padding: 1%;
+    background-color: #364d58;
+    box-shadow: 0 0 2% rgba(0, 0, 0, 0.1);
+    border-radius: 2%;
+    margin: 0.4%;
+    color: white;
+}
+
+
+.footer {
+    margin: 0.4%;
+    padding: 1%;
+    background-color: gray;
+    box-shadow: 0 0 2% rgba(0, 0, 0, 0.1);
+    border-radius: 2%;
+    color: rgb(206, 206, 206);
+}
