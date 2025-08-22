@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Back to home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="articles.html">Articles</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="#">Form</a></li>
+                <li><a href="anchors.html">Anchors</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Sign up</h1>
+
+        <form>
+            <fieldset>
+                <legend>Contact Details</legend>
+                <div><label for="first-name">Your name</label>
+                    <input id="first-name" type="text" name="first-name" placeholder="Enter your name" required>
+                </div>
+
+                <div><label for="last-name">Your last name</label>
+                    <input id="last-name" type="text" name="last-name" placeholder="Enter your last name" required>
+                </div>
+
+                <div><label for="number">Your phone number</label>
+                    <input id="number" type="tel" name="number" pattern="\+380\d{9}" placeholder="+380XXXXXXXXX"
+                        required>
+                </div>
+
+                <div><label for="email">Your email</label>
+                    <input id="email" type="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div><label for="password">Your password</label>
+                    <input id="password" type="password" name="password" placeholder="Enter your password" required>
+                </div>
+
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Select your country:</legend>
+
+                <label>
+                    <input type="radio" name="country" value="ua" required>
+                    Ukraine
+                </label><br>
+
+                <label>
+                    <input type="radio" name="country" value="other">
+                    Other country
+
+                </label>
+                <br>other:
+                <select id="countries" name="countries">
+                    <option value="" disabled selected>Select a country</option>
+                    <option value="poland">Poland</option>
+                    <option value="germany">Germany</option>
+                    <option value="czech">Czech Republic</option>
+                    <option value="italy">Italy</option>
+                </select>
+            </fieldset>
+
+
+            <fieldset>
+                <legend>Personal information</legend>
+                <label>
+                    <input type="checkbox" name="man">
+                    Man
+                </label>
+                <label>
+                    <input type="checkbox" name="woman">
+                    Woman
+                </label>
+
+
+                <div>
+                    <label for="date">Date</label>
+                    <input id="date" type="date" name="date" required>
+                </div>
+            </fieldset>
+
+            <br>
+            <button type="submit">Confirm</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; Lorem.</p>
+    </footer>
+</body>
+
+</html>
