@@ -1,6 +1,5 @@
 body {
     background-color: gray;
-    /* світло-сірий фон сторінки */
     margin: 0;
     font-family: Arial, sans-serif;
 }
@@ -54,9 +53,53 @@ body {
 
 .footer {
     margin: 0.4%;
-    padding: 1%;
-    background-color: gray;
-    box-shadow: 0 0 2% rgba(0, 0, 0, 0.1);
-    border-radius: 2%;
-    color: rgb(206, 206, 206);
+    color: #18242a;
+}
+
+.anchors {}
+
+.anchors a:link {
+    color: rgb(190, 209, 118);
+    text-decoration: none;
+}
+
+.anchors a:visited {
+    color: rgb(190, 209, 118);
+    text-decoration: none;
+}
+
+.anchors a:hover {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+.anchors a:active {
+    color: #c0392b;
+}
+
+fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+button {
+    background: gray;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: gray;
+}
+
+button:active {
+    background: #547c56;
+    transform: scale(0.97);
 }

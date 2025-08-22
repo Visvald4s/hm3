@@ -4,47 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Articles</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="../index.html">Back to home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="#">Articles</a></li>
-                <li><a href="contacts.html">Contacts</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="form.html">Form</a></li>
-                <li><a href="anchors.html">Anchors</a></li>
-            </ul>
-        </nav>
-    </header>
+    <div class="container">
+        <header class="header">
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Back to home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Articles</a></li>
+                    <li><a href="contacts.html">Contacts</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="form.html">Form</a></li>
+                    <li><a href="anchors.html">Anchors</a></li>
+                </ul>
+            </nav>
+        </header>
 
-    <main>
-        <h1>Articles</h1>
+        <main>
 
-        <article>
-            <h2 id="first-article">Article 1</h2>
-            <p><b>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, atque!</b></p>
-        </article>
+            <h1 class="content">Articles</h1>
+            <div class="content">
+                <article>
+                    <h2 id="first-article">Article 1</h2>
+                    <p><b>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, atque!</b></p>
+                </article>
+            </div>
 
-        <article>
-            <h2>Article 2</h2>
-            <p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores voluptatem numquam voluptates.</b>
-            </p>
-        </article>
+            <article class="content">
+                <h2>Article 2</h2>
+                <p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores voluptatem numquam
+                        voluptates.</b>
+                </p>
+            </article>
 
-        <article>
-            <h2>Article 3</h2>
-            <p><b>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem, vero recusandae?</b></p>
-        </article>
-    </main>
+            <article class="content">
+                <h2>Article 3</h2>
+                <p><b>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem, vero recusandae?</b></p>
+            </article>
+        </main>
 
-    <footer>
-        <p>&copy; Lorem.</p>
-    </footer>
+
+        <footer class="footer">
+            <p>&copy; Lorem.</p>
+        </footer>
+    </div>
 </body>
 
 </html>
